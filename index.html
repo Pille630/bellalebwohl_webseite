@@ -373,6 +373,8 @@
     .nav ul a { font-size: clamp(.6rem, 2.75vw, .72rem); letter-spacing: 0; }
     .nav-logo img { height: 24px; }
   }
+  /* sehr schmale Handys: Abstände enger, damit "Unterwegs" in die Zeile passt */
+  @media (max-width: 359px) { .nav ul { gap: .3rem .18rem; padding: 0 .15rem; } }
   /* ============================================================
      BEWEGUNG — Einblenden, Zittern, Hover
      Alles wird bei "Bewegung reduzieren" (Betriebssystem) abgeschaltet.
@@ -441,7 +443,7 @@
         <li class="nav-logo"><a href="#" aria-label="bellalebwohl – nach oben"><img src="logo.png" alt="" width="34" height="34" /></a></li>
         <li><a href="#band">Band</a></li>
         <li><a href="#musik">Musik</a></li>
-        <li><a href="#galerie">Live</a></li>
+        <li><a href="#galerie">Unterwegs</a></li>
         <li><a href="#termine">Termine</a></li>
         <li><a href="#kontakt">Booking</a></li>
         <li><a href="#presse">Presse</a></li>
@@ -546,7 +548,7 @@
      ============================================================ -->
 <section id="galerie" class="yellow">
     <div class="container">
-      <div class="sec-head"><span class="sec-num">04</span><h2>live</h2></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>unterwegs</h2></div>
     </div>
     <div class="film-band">
       <div class="gallery">
